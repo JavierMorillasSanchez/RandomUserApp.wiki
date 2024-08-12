@@ -8,3 +8,7 @@ La arquitectura utilizada es MVVM, que son las siglas para referirse a Model-Vie
 ![MVVM esquema](https://github.com/user-attachments/assets/f50fce06-7640-4e00-a9a8-81515a98f042)
 
 Mediante esta arquitectura, obtenemos una diferenciación clara de capas y responsabilidades de cada clase, haciendo que el desarrollo, la modificación y los test sean más fácilmente gestionables.
+
+# Recursos
+
+La imagen de la arquitectura MVVM está sacada del artículo **Understanding MVVM Architecture in Android** que puedes leer [aqui](https://medium.com/swlh/understanding-mvvm-architecture-in-android-aa66f7e1a70b)
