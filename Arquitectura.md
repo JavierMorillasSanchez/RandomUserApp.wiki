@@ -1,4 +1,4 @@
-## Arquitectura
+# Arquitectura MVVM
 
 La arquitectura utilizada es MVVM, que son las siglas para referirse a Model-View-ViewModel. Mediante esta arquitectura, separamos el código en 3 capas: 
 * Modelo: en esta capa tendremos todos datos y lógica de negocio necesarias para que nuestra app funcione. 
