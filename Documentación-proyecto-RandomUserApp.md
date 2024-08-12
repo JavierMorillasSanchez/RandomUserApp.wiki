@@ -8,7 +8,7 @@ Bienvenido a RandomUserApp, una aplicación para dispositivos Android que muestr
 
 ### Contenidos
 
-1. Random User Generator
+1. Random User Generator Api
 1. Arquitectura y Librerías
 1. Paquetes y Clases
 1. Flujo de la aplicación
