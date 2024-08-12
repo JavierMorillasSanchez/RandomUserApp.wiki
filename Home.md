@@ -1,8 +1,8 @@
 # Introducción
 
 Bienvenido a RandomUserApp, una aplicación para dispositivos Android que muestra un listado de usuarios con datos aleatorios. Mediante esta aplicación podrás: 
-* ver un listado de usuarios.
-* pinchar en un usuario para ampliar la información disponible.
+* mostrar en pantalla un listado de usuarios.
+* pulsar en un usuario para ampliar la información disponible del usuario seleccionado.
 * filtrar por hombres y mujeres.
 * guardar en la memoria del teléfono la última consulta para poder acceder a ella sin necesidad de conexión a internet.
 
