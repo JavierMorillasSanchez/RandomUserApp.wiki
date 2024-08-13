@@ -19,4 +19,9 @@ Puedes visitar la página [Flujo de la aplicación](https://github.com/JavierMor
 
 # Clases
 
+Las clases en este proyecto son autoexplicativas pero cabe destacar la distinción entre: 
+* **RandomUser**
+* **RandomUserModel**
+* **RandomUserEntity**
+
  
