@@ -11,7 +11,7 @@ Bienvenido a RandomUserApp, una aplicación para dispositivos Android que muestr
 1. [Random User Generator Api](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Random-User-Generator-Api)
 1. [Arquitectura](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Arquitectura)
 1. [Librerías](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Librer%C3%ADas)
-1. Paquetes y Clases
-1. Flujo de la aplicación
+1. [Paquetes y Clases]
+1. [Flujo de la aplicación](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Flujos)
 1. Tests
 1. Recursos
