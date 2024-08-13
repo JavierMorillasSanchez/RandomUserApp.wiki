@@ -10,7 +10,7 @@ Esta api es utilizada para evitar desarrollar un backend y centrar el desarrollo
 
 Al obtener un único usuario con cada llamada se ha construido dicha llamada a la api de forma que se ejecuta varias veces para obtener así un listado de varios usuarios; además, dado que la api devuelve un usuario con una amplia información, se ha implementado un fragment en el que se puede observar información adicional a la celda de dicho usuario dentro del listado. 
 
-Puedes comprobar el estado de la información en pantalla visitando la página [Flujo de la aplicación](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Flujo-de-la-aplicaci%C3%B3n) y la implementación de la llamada en la página XXXXXXX
+Puedes comprobar el estado de la información en pantalla visitando la página [Flujo de la aplicación](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Flujo-de-la-aplicaci%C3%B3n) y la implementación de la llamada en la página [Paquetes y Clases](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Paquetes-y-Clases)
 
 # Información Adicional
 
