@@ -15,4 +15,8 @@ En el paquete features, podremos encontrar:
 * **selectNumberOfUsers**: aquí encontraremos el código para obtener el permiso de internet, para recoger el número de usuarios que queremos mostrar y para la navegación a la pantalla del listado de usuarios. 
 * **userDetail**: aquí encontraremos el código del fragment que muestra la información ampliada del usuario que hayamos pulsado. 
 
-Puedes visitar la página [Flujo de la aplicación](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Flujo-de-la-aplicaci%C3%B3n) para ver la representación visual del paquete features. 
+Puedes visitar la página [Flujo de la aplicación](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Flujo-de-la-aplicaci%C3%B3n) para ver la representación visual del paquete features.
+
+# Clases
+
+ 
