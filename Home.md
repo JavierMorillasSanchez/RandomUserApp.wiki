@@ -12,6 +12,6 @@ Bienvenido a RandomUserApp, una aplicación para dispositivos Android que muestr
 1. [Arquitectura](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Arquitectura)
 1. [Librerías](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Librer%C3%ADas)
 1. [Paquetes y Clases]
-1. [Flujo de la aplicación](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Flujos)
+1. [Flujo de la aplicación](https://github.com/JavierMorillasSanchez/RandomUserApp/wiki/Flujo-de-la-aplicaci%C3%B3n)
 1. Tests
 1. Recursos
